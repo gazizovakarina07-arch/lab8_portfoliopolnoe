@@ -3,29 +3,119 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Навыки Карины Газизовой — HTML, CSS, C++, Python и Git</title>
-  <meta name="description" content="Навыки Карины Газизовой: учебная практика HTML и CSS, проекты на C++ и Python, основы баз данных, Excel и Git. Посмотрите, какие технологии я изучаю и применяю.">
+
+  <title>PersonalExpenseAnalyzer — анализ личных расходов</title>
+
+  <meta
+    name="description"
+    content="PersonalExpenseAnalyzer — учебный проект Карины Газизовой на C++ и SQLite: импорт CSV, распределение расходов по категориям, месячные отчёты и экспорт."
+  >
+
   <link rel="stylesheet" href="css/style.css">
   <script src="js/script.js" defer></script>
 </head>
-<body>
+
+<body id="top">
   <header class="header container">
-    <a class="logo" href="index.html" aria-label="На главную">КГ<span>.</span></a>
-    <nav aria-label="Страницы портфолио"><a href="index.html">Главная</a><a href="about.html">Обо мне</a><a href="skills.html">Навыки</a><a href="project.html">Проект</a><a href="contacts.html">Контакты</a></nav>
+    <a class="logo" href="index.html" aria-label="На главную">
+      КГ<span>.</span>
+    </a>
+
+    <nav aria-label="Страницы портфолио">
+      <a href="index.html">Главная</a>
+      <a href="about.html">Обо мне</a>
+      <a href="skills.html">Навыки</a>
+      <a href="project.html" aria-current="page">Проект</a>
+      <a href="contacts.html">Контакты</a>
+    </nav>
   </header>
+
   <main class="container">
-    <h1 class="page-title">Навыки Карины Газизовой</h1>
-<section class="section" id="skills" aria-labelledby="skills-title">
-      <p class="eyebrow">02 / Что я умею</p>
-      <h2 id="skills-title">Навыки и технологии</h2>
-      <div class="skills-grid">
-        <article class="skill"><span class="skill-number">01</span><h3>HTML и CSS</h3><p>Делала учебные работы: создавала структуру веб-страниц и оформляла их с помощью стилей.</p><span class="level">Учебная практика</span></article>
-        <article class="skill"><span class="skill-number">02</span><h3>C++ и Python</h3><p>Создавала проекты. Применяю программирование для решения практических и учебных задач.</p><span class="level">Опыт создания проектов</span></article>
-        <article class="skill"><span class="skill-number">03</span><h3>Базы данных и Excel</h3><p>Знаю основы работы с базами данных и электронными таблицами. В текущем проекте используется SQLite.</p><span class="level">Базовые знания</span></article>
-        <article class="skill"><span class="skill-number">04</span><h3>Git</h3><p>Знакома с основами контроля версий и работой с репозиториями для хранения кода проектов.</p><span class="level">Базовые знания</span></article>
+    <h1 class="page-title">
+      PersonalExpenseAnalyzer — анализ личных расходов
+    </h1>
+
+    <section
+      class="section"
+      id="project"
+      aria-labelledby="project-title"
+    >
+      <p class="eyebrow">03 / Моя работа</p>
+
+      <div class="project">
+        <div class="project-heading">
+          <span class="status">В разработке</span>
+
+          <h2 id="project-title">
+            PersonalExpense<wbr>Analyzer
+          </h2>
+
+          <p class="project-subtitle">
+            Анализ личных расходов
+          </p>
+
+          <div class="tags">
+            <span>C++</span>
+            <span>SQLite</span>
+            <span>CSV</span>
+          </div>
+        </div>
+
+        <div class="project-content">
+          <p>
+            Учебный проект PersonalExpenseAnalyzer на C++
+            предназначен для анализа личных расходов.
+            Хранилище — SQLite. Функции: импорт CSV,
+            назначение категорий, редактирование правил,
+            подготовка месячной сводки, экспорт результатов.
+          </p>
+
+          <p>
+            Источник данных — CSV: текстовый файл
+            с разделителями. Строка соответствует отдельной
+            записи. Импорт переносит содержимое выписки
+            в приложение, заменяя ручной ввод трат.
+          </p>
+
+          <p>
+            Автоматическая классификация использует заданные
+            правила. Пользователь проверяет назначенные
+            категории, исправляет ошибки, добавляет
+            собственные условия обработки похожих платежей.
+            Настройки сохраняются в базе вместе
+            с финансовыми записями.
+          </p>
+
+          <p>
+            Выбор периода ограничивает набор расходов.
+            Группировка объединяет затраты по категориям
+            для сравнения итогов. Отчёт содержит месячную
+            сводку вместо полного списка операций.
+          </p>
+
+          <p>
+            Экспорт формирует отдельный CSV за выбранный
+            месяц. Формат поддерживает дальнейшую обработку
+            в Excel. Исходная информация остаётся в SQLite.
+            Разработка приложения включает чтение файлов,
+            хранение платежей, применение правил
+            и формирование отчётности.
+          </p>
+
+          <a
+            class="text-link"
+            href="https://github.com/gazizovakarina07-arch/PersonalExpenseAnalyzer"
+          >
+            Открыть репозиторий
+          </a>
+        </div>
       </div>
     </section>
   </main>
-  <footer class="footer container"><span>© 2026 Карина Газизова</span><a href="#">Наверх</a></footer>
+
+  <footer class="footer container">
+    <span>© 2026 Карина Газизова</span>
+    <a href="#top">Наверх</a>
+  </footer>
 </body>
 </html>
